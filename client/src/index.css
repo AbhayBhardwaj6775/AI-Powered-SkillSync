@@ -1,0 +1,5 @@
+/* Dark mode basic styles */
+:root{--bg:#0f172a;--card:#0b1220;--text:#e6eef8}
+body{background:var(--bg);color:var(--text);font-family:Inter,Arial;margin:0;padding:0}
+.container{max-width:1000px;margin:40px auto;padding:20px}
+.card{background:var(--card);padding:20px;border-radius:8px}input{width:100%;padding:10px;margin:8px 0;border-radius:6px;border:1px solid #203040;background:#071124;color:var(--text)}button{padding:10px 14px;border-radius:6px;background:#3b82f6;border:none;color:white}a{color:#60a5fa;text-decoration:none}
